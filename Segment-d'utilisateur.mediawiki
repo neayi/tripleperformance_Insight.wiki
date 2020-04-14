@@ -1,7 +1,7 @@
 Un segment d'utilisateur est une liste d'utilisateurs de la plateforme.
 
 Cette liste peut être construite de plusieurs façons : 
-* [[Segment d'utilisateur#import d'adresses emails|Import d'adresses emails]] (permettant d'identifier les utilisateurs en fonction de leur adresse email)
+* [[Segment d'utilisateur#import dadresses emails|Import d'adresses emails]] (permettant d'identifier les utilisateurs en fonction de leur adresse email)
 * [[#Auto inscription à un segment]]
 * [[#Segments automatiques]] en fonction de la localisation géographique de l'utilisateur et/ou de ses cultures
 * [[#Invitation email]]
