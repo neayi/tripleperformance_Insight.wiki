@@ -7,6 +7,6 @@ Un contributeur peut avoir les [[droits contributeurs]] suivants :
 
 Tous les contributeurs peuvent utiliser la brique Questions / Réponses.
 
-Dans son espace, un contributeur a accès à des tableaux de bord, sur lesquels il peut suivre le trafic de la plateforme en filtrant sur certains segments. Les segments sont créés soit au niveau de l'organisme, soit au niveau de chaque contributeur.
+Dans son espace, un contributeur a accès à des tableaux de bord, sur lesquels il peut suivre le trafic de la plateforme en filtrant sur certains [[Segment d'utilisateur | segments]]. Les [[Segment d'utilisateur | segments]] sont créés soit au niveau de l'organisme, soit au niveau de chaque contributeur.
 
-Pour chaque segment, le contributeur peut décider d'activer ou non les notifications (recevoir un email quand un membre du segment poste une question ou une réponse).
+Pour chaque [[Segment d'utilisateur | segment]], le contributeur peut décider d'activer ou non les notifications (recevoir un email quand un membre du segment poste une question ou une réponse).
