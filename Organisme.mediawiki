@@ -1,0 +1,10 @@
+Un organisme est une société composée d'un certain nombre de [[Contributeur | contributeurs]], qui utilise la plateforme pour gérer sa relation avec les agriculteurs intéressés par son activité.
+
+Un organisme est constitué sur la plate-forme par : 
+* Une fiche organisme, avec Intitulé, type (champs libre), logo, adresse
+* Une liste de [[Contributeur | contributeurs]], qui sont des utilisateurs de la plateforme avec des droits particuliers et reliés à l'organisme
+* Une liste de [[Segment d'utilisateur | segments d'utilisateurs]] - créés pour suivre l'activité de la plateforme
+
+Les contributeurs des organismes peuvent utiliser la plateforme comme n'importe quel autre utilisateur, mais ont la possibilité d'avoir des règles de notifications avancées, des tableaux de bord, etc.
+
+Un administrateur est capable de modifier la liste des contributeurs et de gérer les droits des contributeurs.
