@@ -1,9 +1,0 @@
-La plateforme Triple Performance s'articule autour de briques logicielles collaboratives, associées entre elles par une intégration légère (utilisateurs).
-
-On y trouve en particulier une brique de ''Questions / Réponses'', ainsi qu'une brique ''Wiki''.
-
-La brique "Insights" sert à : 
-* Gérer les [[Organisme | organismes]] (Chambres d'agriculture, coopératives, négoces, agro-fournisseurs)
-* Gérer les [[Contributeur | contributeurs]] de ces organismes
-* Gérer les [[Segment d'utilisateur | segments d'utilisateurs]] de la plateforme
-* Accéder à un certain nombre de [[tableaux de bord]]
